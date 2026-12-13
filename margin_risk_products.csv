@@ -1,0 +1,4 @@
+Product ID,Product Name,Revenue,Cost,Gross_Profit,Units,Order_Lines,Gross_Margin_%,Profit_per_Unit,Revenue_Contribution_%,Profit_Contribution_%,Performance Segment
+OTH-LIC-15000,Lickable Wallpaper,7860.0,3930.0,3930.0,393,94,50.0,10.0,5.543658319370156,4.205781504835043,High Sales / Low Margin
+OTH-KAZ-38000,Kazookles,1205.75,1113.0,92.75,371,96,7.6923076923076925,0.25,0.8504155239924384,0.09925858386092881,High Sales / Low Margin
+OTH-GUM-21000,Wonka Gum,597.5,286.8,310.7,478,120,52.0,0.65,0.4214167742778203,0.33250287876647533,High Sales / Low Margin
